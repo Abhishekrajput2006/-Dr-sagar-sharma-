@@ -568,3 +568,27 @@ h1,h2,h3,h4,p,figure,blockquote{margin:0}
 @media(min-width:1000px){.process-steps{gap:38px}.process-steps li:not(:last-child):after{content:"";position:absolute;width:95px;height:70px;border:4px solid #d9e0e6;border-left:0;border-bottom:0;border-radius:0 80px 0 0;top:48px;right:-68px;transform:rotate(28deg);z-index:-1}.process-steps li:nth-child(even):after{transform:rotate(208deg);top:45px}}
 @media(max-width:900px){.home-highlight-grid{gap:34px}.process-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:42px}.process-photo-wrap{width:190px;height:190px}}
 @media(max-width:600px){.home-highlight{padding:52px 0}.home-highlight-grid{grid-template-columns:1fr;gap:24px}.home-highlight-grid.reverse .home-highlight-photo{order:0}.home-highlight-photo,.home-highlight-photo img{height:250px;max-height:250px}.process-photo .sec-head{margin-bottom:38px}.process-steps{grid-template-columns:1fr;gap:38px}.process-photo-wrap{width:190px;height:190px;margin-bottom:22px}.process-steps h3{font-size:20px}.process-steps p{font-size:14px;max-width:340px}.process-steps li:after{display:none!important}}
+
+/* before/after wide tile */
+.gal-grid .g.g-wide{grid-column:1/-1;grid-row:span 2}
+.gal-grid .g.g-wide img{object-fit:contain;background:#f3f3f3}
+@media(min-width:1000px){.gal-grid.even .g.g-wide{grid-column:span 2;grid-row:span 1}}
+
+/* logo lockup */
+.brand-logo{height:46px;width:auto;display:block}
+.f-logo{height:54px;width:auto;display:block}
+.gal-grid .g.g-wide{grid-column:1/-1;grid-row:span 2}
+@media(min-width:1000px){.brand-logo{height:62px}.brand{width:auto;min-width:300px}}
+.about-img>img{object-position:50% 38%}
+/* mobile bottom nav fix: labels stay inside the bar, icons not clipped */
+@media(max-width:999px){
+  .bnav{height:78px;padding:0 6px}
+  .bn{justify-content:flex-end;gap:5px;padding-bottom:13px;font-size:11px;line-height:1}
+  .bn>span:last-child{display:block;line-height:1;white-space:nowrap}
+  .bn-ico{width:30px;height:30px;font-size:21px}
+  .bn.active .bn-ico{width:46px;height:46px;font-size:23px;transform:translateY(-4px);box-shadow:0 0 0 3px #fff,0 10px 18px -6px rgba(20,86,107,.7)}
+  .bn.active .bn-ico::after{inset:-3px}
+  body{padding-bottom:110px}
+}
+
+.book-grid{grid-template-columns:1fr!important;max-width:760px;margin-inline:auto}
